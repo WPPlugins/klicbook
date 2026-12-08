@@ -1,0 +1,144 @@
+/* KlicBook — archives-list template styles */
+
+.klicbook-archives,
+.klicbook-archives * {
+    box-sizing: border-box;
+}
+
+.klicbook-archives {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    color: #222;
+}
+
+.klicbook-archives .klicbook-archives__title {
+    margin: 0 0 32px 0;
+    padding: 0;
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #111;
+}
+
+.klicbook-archives .klicbook-archives__grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 24px;
+    margin: 0 0 40px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.klicbook-archives .klicbook-archives__card {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none !important;
+    color: inherit !important;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 20px 16px;
+    transition: box-shadow .2s ease, transform .2s ease;
+}
+
+.klicbook-archives .klicbook-archives__card:hover {
+    box-shadow: 0 10px 28px rgba(0,0,0,.10);
+    transform: translateY(-3px);
+}
+
+.klicbook-archives .klicbook-archives__image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #f0f0f0;
+    margin: 0 0 14px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.klicbook-archives .klicbook-archives__image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    display: block;
+    margin: 0 !important;
+}
+
+.klicbook-archives .klicbook-archives__image--placeholder {
+    color: #999;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.klicbook-archives .klicbook-archives__name {
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 600;
+    color: #111;
+}
+
+.klicbook-archives .klicbook-archives__count {
+    margin: 4px 0 0 0;
+    padding: 0;
+    font-size: 13px;
+    color: #777;
+}
+
+.klicbook-archives .klicbook-archives__pagination {
+    margin: 40px 0 0 0;
+    text-align: center;
+}
+
+.klicbook-archives .klicbook-archives__pagination .nav-links {
+    display: inline-flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.klicbook-archives .klicbook-archives__pagination a,
+.klicbook-archives .klicbook-archives__pagination span {
+    display: inline-block;
+    min-width: 38px;
+    padding: 8px 12px;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+}
+
+.klicbook-archives .klicbook-archives__pagination .current {
+    background: #111;
+    color: #fff;
+    border-color: #111;
+}
+
+.klicbook-archives .klicbook-archives__empty {
+    padding: 60px 0;
+    text-align: center;
+    color: #777;
+}
+
+@media (max-width: 640px) {
+    .klicbook-archives .klicbook-archives__title {
+        font-size: 24px;
+    }
+    .klicbook-archives .klicbook-archives__grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 16px;
+    }
+    .klicbook-archives .klicbook-archives__image {
+        width: 90px;
+        height: 90px;
+    }
+}

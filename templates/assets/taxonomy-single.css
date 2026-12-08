@@ -1,0 +1,337 @@
+/* KlicBook — taxonomy-single template styles */
+
+/* Scoped reset — fights Astra/WooCommerce inheritance */
+.klicbook-taxonomy-archive,
+.klicbook-taxonomy-archive * {
+    box-sizing: border-box;
+}
+
+.klicbook-taxonomy-archive {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: inherit;
+    color: #222;
+}
+
+/* ---- Term header ---- */
+.klicbook-taxonomy-archive .klicbook-taxonomy-header {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin: 0 0 40px 0;
+    padding: 0 0 32px 0;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-header__image {
+    flex: 0 0 auto;
+    width: 140px;
+    max-width: 140px;
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-header__image img {
+    display: block;
+    width: 100%;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-header__content {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-header__title {
+    margin: 0 0 6px 0;
+    padding: 0;
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #111;
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-header__meta {
+    margin: 0 0 12px 0;
+    padding: 0;
+    font-size: 14px;
+    color: #777;
+    font-weight: 500;
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-header__description {
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #555;
+    max-width: 720px;
+}
+
+/* ---- Grid ---- */
+.klicbook-taxonomy-archive .klicbook-product-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 28px;
+    margin: 0 0 40px 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* ---- Card ---- */
+.klicbook-taxonomy-archive .klicbook-card {
+    display: flex !important;
+    flex-direction: column;
+    text-decoration: none !important;
+    color: inherit !important;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: box-shadow .25s ease, transform .25s ease;
+    box-shadow: 0 2px 12px rgba(0,0,0,.06);
+    position: relative;
+}
+
+.klicbook-taxonomy-archive .klicbook-card:hover {
+    box-shadow: 0 16px 36px rgba(0,0,0,.14);
+    transform: translateY(-4px);
+}
+
+.klicbook-taxonomy-archive .klicbook-card__media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: #f2f2f2;
+}
+
+.klicbook-taxonomy-archive .klicbook-card__media img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover;
+    margin: 0 !important;
+    transition: transform .4s ease;
+}
+
+.klicbook-taxonomy-archive .klicbook-card:hover .klicbook-card__media img {
+    transform: scale(1.05);
+}
+
+/* soft bottom fade for badge legibility */
+.klicbook-taxonomy-archive .klicbook-card__media::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 40%;
+    background: linear-gradient(to top, rgba(0,0,0,.35), rgba(0,0,0,0));
+    pointer-events: none;
+    z-index: 1;
+}
+
+.klicbook-taxonomy-archive .klicbook-card__badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    display: inline-block;
+    background: #dc2626;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 999px;
+    line-height: 1;
+    letter-spacing: .3px;
+    z-index: 3;
+    box-shadow: 0 4px 10px rgba(220,38,38,.35);
+}
+
+.klicbook-taxonomy-archive .klicbook-card__body {
+    padding: 16px 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1 1 auto;
+}
+
+.klicbook-taxonomy-archive .klicbook-card__title {
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 600;
+    color: #111;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 2.8em;
+}
+
+.klicbook-taxonomy-archive .klicbook-card__price {
+    margin: auto 0 0 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #111;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.klicbook-taxonomy-archive .klicbook-card__price del {
+    color: #999 !important;
+    font-weight: 400;
+    font-size: 13px;
+    margin: 0;
+}
+
+.klicbook-taxonomy-archive .klicbook-card__price ins {
+    text-decoration: none;
+    color: #111 !important;
+    font-weight: 700;
+}
+
+.klicbook-taxonomy-archive .klicbook-card__price span.amount {
+    color: #111;
+}
+
+/* ---- Pagination ---- */
+.klicbook-taxonomy-archive .klicbook-taxonomy-pagination {
+    margin: 40px 0 0 0;
+    text-align: center;
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-pagination .nav-links {
+    display: inline-flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-pagination a,
+.klicbook-taxonomy-archive .klicbook-taxonomy-pagination span {
+    display: inline-block;
+    min-width: 38px;
+    padding: 8px 12px;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+    transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-pagination a:hover {
+    background: #f3f3f3;
+    border-color: #d5d5d5;
+}
+
+.klicbook-taxonomy-archive .klicbook-taxonomy-pagination .current {
+    background: #111;
+    color: #fff;
+    border-color: #111;
+}
+
+/* ---- Empty state ---- */
+.klicbook-taxonomy-archive .klicbook-taxonomy-empty {
+    padding: 60px 0;
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+}
+
+/* ---- Responsive: tablet ---- */
+@media (max-width: 900px) {
+    .klicbook-taxonomy-archive .klicbook-product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 20px;
+    }
+}
+
+/* ---- Responsive: mobile ---- */
+@media (max-width: 640px) {
+    .klicbook-taxonomy-archive {
+        padding: 24px 14px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-taxonomy-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 14px;
+        margin-bottom: 28px;
+        padding-bottom: 24px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-taxonomy-header__image {
+        width: 100px;
+        max-width: 100px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-taxonomy-header__image img {
+        height: 100px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-taxonomy-header__content {
+        width: 100%;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-taxonomy-header__title {
+        font-size: 22px;
+        margin-bottom: 4px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-taxonomy-header__meta {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-taxonomy-header__description {
+        font-size: 14px;
+        line-height: 1.55;
+        margin: 0 auto;
+        max-width: 100%;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-card {
+        border-radius: 12px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-card__body {
+        padding: 10px 11px 13px;
+        gap: 6px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-card__title {
+        font-size: 13px;
+        line-height: 1.35;
+        min-height: 2.7em;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-card__price {
+        font-size: 14px;
+        gap: 4px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-card__price del {
+        font-size: 12px;
+    }
+
+    .klicbook-taxonomy-archive .klicbook-card__badge {
+        top: 8px;
+        left: 8px;
+        font-size: 11px;
+        padding: 4px 8px;
+    }
+}
